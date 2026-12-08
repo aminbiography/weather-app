@@ -11,6 +11,8 @@
 
 A responsive, browser-based weather application built with HTML5, CSS3, and Vanilla JavaScript. Powered by the Open-Meteo Geocoding and Weather APIs, the application allows users to search for cities, explore location suggestions, access weather information using device geolocation, and view current weather conditions alongside a 7-day forecast.
 
+---
+
 ## Live Demo
 
 [View Weather-App](https://aminbiography.github.io/weather-app/)
@@ -31,6 +33,8 @@ The interface uses CSS Flexbox, responsive media queries, interactive controls, 
 
 The application does not require an API key for its current Open-Meteo integration.
 
+---
+
 ## Project Objectives
 
 - Explore the core principles of weather application development using JavaScript.
@@ -43,6 +47,8 @@ The application does not require an API key for its current Open-Meteo integrati
 - Develop responsive interfaces using CSS Flexbox and media queries.
 - Understand API response structures and the relationship between geographical coordinates and weather information.
 - Support coding exploration, research, and practical experimentation with frontend development and external API integration.
+
+---
 
 ## Key Features
 
@@ -62,6 +68,8 @@ The application does not require an API key for its current Open-Meteo integrati
 - **Dynamic DOM Rendering:** Updates the weather display without reloading the page.
 - **Responsive Forecast Layout:** Uses flexible forecast cards that adapt to different screen sizes.
 - **No API Key Required:** Uses Open-Meteo services without requiring an API key for the current implementation.
+
+---
 
 ## Weather Information Displayed
 
@@ -898,6 +906,7 @@ flowchart TD
     R --> S[Display Weather Results]
     S --> T[Refresh or Search Another Location]
 ```
+---
 
 ### Application Workflow Summary
 
@@ -909,6 +918,8 @@ flowchart TD
 6. JavaScript processes the JSON response.
 7. The weather container is updated dynamically.
 8. The user can refresh the interface or perform another search.
+
+---
 
 ## API Integration
 
@@ -959,6 +970,8 @@ The application uses this service to retrieve:
 - [Open-Meteo Geocoding API](https://open-meteo.com/en/docs/geocoding-api)
 - [Open-Meteo Weather API](https://open-meteo.com/en/docs)
 
+---
+
 ## Technologies Used
 
 | Technology | Purpose |
@@ -974,13 +987,18 @@ The application uses this service to retrieve:
 | Browser Geolocation API | Retrieval of device coordinates |
 | GitHub Pages | Static website hosting |
 
+---
+
 ## Project Structure
 
 ```text
-weather-app/
-│
-└── index.html
+weather-app-main/
+├── index.html
+├── style.css
+├── app.js
+└── README.md
 ```
+---
 
 ### File Responsibilities
 
@@ -1069,6 +1087,8 @@ The geolocation feature requires browser support and permission. For deployed ap
 | User accounts | Not implemented | No authentication or account management exists |
 | Dark/light mode toggle | Not implemented | No theme switching control exists |
 
+---
+
 ## Testing and Verification
 
 The following checks can be used to examine the application's behavior.
@@ -1125,6 +1145,8 @@ The following points describe limitations and implementation details identified 
 
 These details should be considered when extending or refactoring the application.
 
+---
+
 ## Potential Enhancements
 
 The following improvements could extend the application's functionality.
@@ -1167,6 +1189,8 @@ The following improvements could extend the application's functionality.
 - Add service-worker support and offline caching where appropriate.
 
 These are proposed enhancements and are not part of the current implementation.
+
+---
 
 ## Author
 
