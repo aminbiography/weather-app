@@ -1,0 +1,89 @@
+:root{--bg1:#343533;--bg2:#85ff00}
+  body{
+    font-family:Arial,system-ui; background:linear-gradient(to bottom,var(--bg1),var(--bg2));
+    color:#fff; margin:0; padding:20px 20px 0; text-align:center;
+    min-height:100vh; box-sizing:border-box; display:flex; flex-direction:column;
+  }
+  h1{margin:.2rem 0 10px}
+
+  /* === Horizontal controls === */
+  .bar{
+    display:flex; flex-direction:row; flex-wrap:wrap; align-items:center; gap:10px;
+    width:100%; max-width:1100px; margin:0 auto 10px; justify-content:center;
+  }
+  .suggest-wrap{position:relative; flex:0 1 50%; max-width:50%; min-width:200px}
+  input[type="text"]{
+    box-sizing:border-box; padding:12px; width:100%; border:none; border-radius:6px; outline:none
+  }
+  button{
+    flex:0 0 auto; width:auto; padding:12px 14px; border:none; border-radius:6px;
+    color:#000; background:#85ff00; cursor:pointer; white-space:nowrap
+  }
+  button:hover{background:#c56eea}
+  button[disabled]{opacity:.7; cursor:not-allowed}
+  #refreshBtn{ background:#c56eea }
+  #refreshBtn:hover{ background:#85ff00 }
+
+  /* Weather card now sits below the stacked controls */
+  #weather{
+    margin:16px auto 0; background:rgba(0,0,0,.2); padding:18px; border-radius:10px;
+    min-width:280px; width:min(100%, 920px); min-height:380px; max-width:860px;
+  }
+
+  footer{
+    margin: auto -20px 0; padding:18px 8px; font-size:14px;
+    color:#fff; background:#416919; width:calc(100% + 40px);
+    box-sizing:border-box; text-align:center; flex-shrink:0;
+  }
+
+  .forecast{display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-top:16px}
+  .day{background:rgba(255,255,255,.2); border-radius:8px; padding:10px; width:140px}
+  .muted{opacity:.9}
+
+  /* suggestions */
+  .suggest{
+    position:absolute; left:0; right:0; top:110%; background:#0b1220;
+    border:1px solid rgba(255,255,255,.15); border-radius:8px; overflow:hidden;
+    box-shadow:0 8px 24px rgba(0,0,0,.35); z-index:10; max-height:60vh; overflow:auto
+  }
+  .suggest.hidden{display:none}
+  .suggest-item{padding:10px 12px; text-align:left; cursor:pointer}
+  .suggest-item:hover{background:rgba(255,255,255,.08)}
+
+  .row{margin-top:8px}
+  .spin{display:inline-block; width:16px; height:16px; border-radius:50%; border:2px solid rgba(255,255,255,.35); border-top-color:#fff; animation:spin 1s linear infinite; vertical-align:-3px}
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  /* Keep controls in a row where space allows; wrap cleanly on narrow screens. */
+  @media (max-width: 600px){
+    .bar{justify-content:center}
+    .suggest-wrap{flex:1 1 100%; max-width:100%; min-width:0}
+    .bar button{flex:0 1 auto}
+  }
+
+  /* Extra-small phones: forecast tiles go 100% width */
+  @media (max-width: 380px){
+    .day{ width:100%; }
+  }
+  @media (max-width: 480px){
+  .day {
+    width: 100%;
+  }
+}
+  .forecast {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+  }
+
+  .day {
+    flex: 1 1 140px;   /* allows it to shrink/grow */
+    min-width: 120px;
+    max-width: 100%;
+  }
+  @media (max-width: 480px){
+    .day { min-width: 100%; }
+  }
+
+#refreshBtn{display:none}
